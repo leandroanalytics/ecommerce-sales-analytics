@@ -60,7 +60,7 @@ ecommerce-sales-analytics/
 - **Ticket médio:** faturamento ÷ número de pedidos (é um valor **por pedido**, não por cliente).
 - **Clientes únicos:** contagem de `customer_unique_id`, já que o `customer_id` muda a cada pedido.
 - **Nota média:** média de `review_score` de todas as avaliações.
-- **Entregas no prazo:** pedidos cuja **data** de entrega é menor ou igual à **data** estimada, entre os 96.476 que têm as duas datas preenchidas. A comparação é feita só pelo dia, sem a hora: a data estimada não tem horário (é sempre 00:00), então quem recebeu no próprio dia previsto está no prazo. Comparando data e hora, 1.292 pedidos entregues no dia certo seriam contados como atrasados, embora tenham nota média de 4,03, igual à dos pedidos no prazo.
+- **Entregas no prazo:** pedidos cuja **data** de entrega é menor ou igual à **data** estimada, entre os 96.476 que têm as duas datas preenchidas. A comparação é feita só pelo dia, sem a hora: a data estimada não tem horário (é sempre 00:00), então quem recebeu no próprio dia previsto está no prazo. Comparando data e hora, 1.280 pedidos avaliados que chegaram no dia previsto seriam contados como atrasados, embora tenham nota média de 4,03, muito mais próxima da dos pedidos no prazo (4,29) do que da dos atrasados (2,27).
 - **Atraso médio:** dias de calendário entre a data estimada e a data de entrega, considerando só os 6.535 pedidos atrasados.
 
 ## Dashboard (Power BI)
